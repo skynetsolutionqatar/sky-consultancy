@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Global Education | Study Abroad Consultancy</title>
+<meta name="description" content="Personal study-abroad guidance: course and university selection, applications, scholarships, visas and pre-departure support.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Meridian Global Education">
+<meta property="og:description" content="Your global education journey starts here.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200&h=630&fit=crop&q=75">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ---------- Themes: add a new one by adding one line here and one in THEMES ---------- */
+:root{--p:#14284b;--a:#f26a21;--on-a:#1b1206}
+[data-theme=earth]{--p:#8f3f27;--a:#9caf88;--on-a:#16200f}
+[data-theme=luxury]{--p:#6d1a36;--a:#e8d3a2;--on-a:#2a1d05}
+[data-theme=nature]{--p:#1f4d36;--a:#e59aa4;--on-a:#2b0c11}
+[data-theme=minimal]{--p:#111111;--a:#e9e2d3;--on-a:#111111}
+[data-theme=ocean]{--p:#0d5257;--a:#ff7f6e;--on-a:#2c0a05}
+[data-theme=creative]{--p:#47267a;--a:#ffd23f;--on-a:#251c00}
+[data-theme=soft]{--p:#5c4033;--a:#dca7a7;--on-a:#2a1212}
+[data-theme=fresh]{--p:#2b3138;--a:#8fdcbc;--on-a:#08251a}
+[data-theme=elegant]{--p:#4a5124;--a:#f0e6c2;--on-a:#262205}
+:root{
+  --bg:#faf8f5;--surface:#fff;--ink:#17181c;--muted:#5d606b;--line:rgba(20,20,30,.1);
+  --tint:color-mix(in srgb,var(--p) 6%,var(--bg));
+  --shadow:0 1px 2px rgba(15,20,35,.05),0 18px 45px -18px rgba(15,20,35,.22);
+  --r:24px;--serif:"Fraunces",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip}
+img{max-width:100%;display:block;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);color:var(--p)}
+h2{font-size:clamp(2rem,4vw,3.1rem);color:var(--p)}
+h3{font-size:1.25rem}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,120px) 0;position:relative}
+.tinted{background:var(--tint)}
+.head{max-width:680px;margin-bottom:48px}
+.head p{color:var(--muted);margin-top:14px;font-size:1.08rem}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:3px;border-radius:3px;background:var(--a)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:99px;font-weight:700;font-size:.95rem;border:1.5px solid transparent;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.primary{background:var(--p);color:#fff}
+.accent{background:var(--a);color:var(--on-a)}
+.ghost{border-color:color-mix(in srgb,var(--p) 30%,transparent);color:var(--p)}
+.more{font-weight:700;font-size:.9rem;color:var(--p);display:inline-flex;gap:6px}
+.more::after{content:"→";transition:transform .25s}
+.more:hover::after{transform:translateX(5px)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s,border-color .35s}
+.lift:hover{transform:translateY(-8px);border-color:color-mix(in srgb,var(--a) 70%,transparent)}
+.glass{background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);border:1px solid rgba(255,255,255,.7);box-shadow:var(--shadow);border-radius:20px}
+.badge{display:inline-block;background:var(--a);color:var(--on-a);font-size:.75rem;font-weight:700;padding:5px 12px;border-radius:99px}
+.ico{width:52px;height:52px;flex:none;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--a) 28%,#fff);color:var(--p);transition:.35s}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.lift:hover .ico{background:var(--p);color:#fff;transform:rotate(-6deg)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.chip{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:.9rem}
+.chip[aria-pressed=true]{background:var(--p);color:#fff;border-color:var(--p)}
+.note{font-size:.85rem;color:var(--muted);margin-top:24px}
+
+/* ---------- Header ---------- */
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px}
+header{position:fixed;inset:12px 0 auto;z-index:50}
+.bar{display:flex;align-items:center;gap:20px;padding:10px 12px 10px 20px;border-radius:99px;border:1px solid transparent;transition:.3s}
+header.scrolled .bar,header.open .bar{background:rgba(255,255,255,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-color:var(--line);box-shadow:var(--shadow)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--p);margin-right:auto;white-space:nowrap}
+.logo i{width:36px;height:36px;border-radius:12px;background:var(--p);color:var(--a);display:grid;place-items:center;font-style:normal}
+.menu{display:flex;gap:2px;list-style:none;align-items:center}
+.menu a,.menu button{display:block;padding:8px 9px;font-size:.87rem;font-weight:600;border-radius:12px;white-space:nowrap}
+.menu a:hover,.menu button:hover{background:color-mix(in srgb,var(--p) 8%,transparent)}
+.drop{position:relative}
+.sub{position:absolute;top:100%;left:0;list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:8px;min-width:200px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s}
+.drop:hover .sub,.drop:focus-within .sub{opacity:1;visibility:visible;transform:none}
+.header-cta{min-height:44px;padding:0 20px;white-space:nowrap}
+.burger{display:none;width:44px;height:44px;font-size:1.5rem}
+@media(max-width:1180px){
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:calc(100% + 8px);left:20px;right:20px;flex-direction:column;align-items:stretch;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:14px;max-height:calc(100dvh - 110px);overflow:auto}
+  header.open .menu{display:flex}
+  .menu a,.menu button{padding:12px;width:100%;text-align:left;font-size:1rem}
+  .sub{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:0 0 0 16px;display:none}
+  .drop:focus-within .sub,.drop:hover .sub{display:block}
+}
+@media(max-width:560px){.header-cta{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{padding-top:150px;overflow:hidden;background:radial-gradient(60% 60% at 90% 10%,color-mix(in srgb,var(--a) 28%,transparent),transparent 70%),radial-gradient(50% 60% at 0% 100%,color-mix(in srgb,var(--p) 14%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.hero h1 em{font-style:italic;font-weight:500;background:linear-gradient(transparent 68%,color-mix(in srgb,var(--a) 55%,transparent) 0)}
+.hero p{font-size:1.15rem;color:var(--muted);margin:24px 0 32px;max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.countries{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;font-size:.85rem;font-weight:600}
+.countries span{padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}
+.art{position:relative;height:580px}
+.art .main{position:absolute;inset:0 30px 40px 40px;width:calc(100% - 70px);height:calc(100% - 40px);border-radius:200px 200px 28px 28px;box-shadow:var(--shadow)}
+.float{position:absolute;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:.85rem;line-height:1.35;animation:float 6s ease-in-out infinite}
+.float b{display:block;font-size:.95rem}
+.float .ico{width:42px;height:42px;border-radius:13px}
+.f1{top:90px;left:-8px}.f2{top:240px;right:-8px;animation-delay:-2s}.f3{bottom:70px;left:0;animation-delay:-4s}.f4{bottom:0;right:20px;animation-delay:-1s}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media(max-width:920px){.hero .wrap{grid-template-columns:1fr}.art{height:500px}}
+@media(max-width:520px){.art{height:auto;display:grid;gap:12px}.art .main{position:static;width:100%;height:360px;border-radius:140px 140px 24px 24px}.float{position:static;animation:none}}
+
+/* ---------- Sections ---------- */
+.stats{padding:40px 0}
+.stats .grid{grid-template-columns:repeat(4,1fr)}
+.stat{padding:28px;text-align:center}
+.stat b{display:block;font:600 clamp(2rem,4vw,3rem)/1.1 var(--serif);color:var(--p)}
+.stat span{color:var(--muted);font-weight:600;font-size:.9rem}
+@media(max-width:760px){.stats .grid{grid-template-columns:1fr 1fr}.stat{padding:20px 10px}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split>*{min-width:0}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:40px}}
+.collage{position:relative;padding-bottom:80px}
+.collage>img:first-child{width:82%;height:460px;border-radius:var(--r)}
+.collage>img:nth-child(2){position:absolute;right:0;bottom:0;width:52%;height:260px;border-radius:var(--r);border:8px solid var(--bg)}
+.ticks{list-style:none;display:grid;gap:18px;margin:28px 0}
+.ticks li{display:flex;gap:14px}
+.ticks li::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--a);color:var(--on-a);display:grid;place-items:center;font-weight:700}
+.dest{overflow:hidden;display:flex;flex-direction:column}
+.shot{position:relative;height:200px;overflow:hidden;background:var(--p)}
+.shot img{width:100%;height:100%;transition:transform .7s}
+.lift:hover .shot img{transform:scale(1.09)}
+.shot .glass{position:absolute;left:12px;bottom:12px;padding:5px 12px;font-size:.75rem;font-weight:700;border-radius:99px}
+.body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body p{color:var(--muted);font-size:.93rem}
+.body .more{margin-top:auto;padding-top:6px;align-self:flex-start}
+.pad{padding:28px}
+.pad h3{margin:18px 0 8px}
+.pad p{color:var(--muted);font-size:.93rem}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 40px;scrollbar-width:thin}
+.rail>*{flex:0 0 min(340px,85%);scroll-snap-align:start}
+.crest{width:64px;height:64px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;font:600 1.2rem var(--serif);border:4px solid var(--a)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.steps li{counter-increment:s;padding:26px 26px 26px 92px;position:relative}
+.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:22px;top:26px;width:50px;height:50px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps li::after{content:"";position:absolute;left:47px;top:84px;bottom:-22px;border-left:2px dashed color-mix(in srgb,var(--a) 80%,transparent)}
+.steps li:nth-child(n+7)::after{display:none}
+.steps p{font-size:.9rem;color:var(--muted);margin-top:6px}
+@media(max-width:960px){.steps{grid-template-columns:1fr}.steps li:nth-child(n+7)::after{display:block}.steps li:last-child::after{display:none}}
+.dark{background:var(--p);color:#fff;overflow:hidden}
+.dark h2{color:#fff}
+.dark .head p{color:rgba(255,255,255,.8)}
+.dark::after{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:var(--a);filter:blur(140px);opacity:.25;right:-150px;top:-150px;pointer-events:none}
+.dark .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+.dark .card p{color:rgba(255,255,255,.78)}
+.quote{padding:30px;display:flex;flex-direction:column;gap:18px}
+.quote blockquote{font:500 1.15rem/1.5 var(--serif);flex:1}
+.who{display:flex;gap:12px;align-items:center;font-size:.85rem}
+.who i{width:48px;height:48px;border-radius:50%;background:var(--a);color:var(--on-a);display:grid;place-items:center;font-style:normal;font-weight:700}
+.video{min-height:300px;border-radius:var(--r);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:10px;padding:28px;color:#fff;background:linear-gradient(transparent,rgba(5,8,18,.85)),url(https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=70) center/cover}
+.arrows{display:flex;gap:10px;position:relative;z-index:1}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid currentColor;font-size:1.2rem}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:700;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--p);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--muted);animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.cta{border-radius:32px;background:linear-gradient(120deg,color-mix(in srgb,var(--a) 30%,#fff),#fff 70%);padding:clamp(28px,5vw,64px);box-shadow:var(--shadow)}
+.counsellor{position:relative}
+.counsellor>img{width:100%;height:440px;border-radius:var(--r);object-position:top}
+.cal{position:absolute;left:16px;bottom:16px;padding:18px;width:230px}
+.cal .days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px;font-size:.72rem;text-align:center}
+.cal .days span{padding:3px 0;border-radius:7px}
+.cal .days .on{background:var(--p);color:#fff}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:clamp(22px,4vw,40px)}
+label{font-weight:600;font-size:.85rem;display:block}
+.full{grid-column:1/-1}
+input,select,textarea{width:100%;margin-top:6px;padding:13px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg)}
+input:focus,select:focus,textarea:focus{border-color:var(--p);outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--p) 15%,transparent)}
+[aria-invalid=true]{border-color:#c62828}
+.err{color:#b3261e;font-size:.8rem;display:block;min-height:1.2em}
+.status{grid-column:1/-1;padding:14px 16px;border-radius:14px;background:var(--tint);font-weight:600}
+.status:empty{display:none}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+iframe{width:100%;height:260px;border:0;border-radius:var(--r);margin-top:24px}
+footer{background:#0e1017;color:#c9cbd4;padding:80px 0 32px;font-size:.9rem}
+footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px}
+footer .logo{color:#fff;margin-bottom:16px}
+footer h3{color:#fff;font:700 .95rem "Plus Jakarta Sans",sans-serif;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:#fff;text-decoration:underline}
+.news{display:flex;gap:8px;margin-top:18px;max-width:340px}
+.news input{margin:0;background:#1b1e28;border-color:#2c3040;color:#fff;min-width:0}
+.legal{border-top:1px solid #262a36;margin-top:48px;padding-top:24px;display:flex;flex-wrap:wrap;gap:18px}
+.legal span{margin-right:auto}
+@media(max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){footer .cols{grid-template-columns:1fr}}
+.tools{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.fab{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--shadow);font-weight:700}
+.wa{background:#1f8f4d;color:#fff;font-size:.85rem}
+.swatches{padding:12px;display:grid;grid-template-columns:repeat(5,36px);gap:8px}
+.swatches[hidden]{display:none}
+.swatches button{width:36px;height:36px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.swatches button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+dialog{margin:auto;width:min(520px,100% - 32px);border:0;border-radius:var(--r);padding:32px;box-shadow:var(--shadow);color:var(--ink)}
+dialog::backdrop{background:rgba(8,10,20,.55);backdrop-filter:blur(4px)}
+dialog p{margin:14px 0 24px;color:var(--muted)}
+
+/* Scroll reveal only applies once JavaScript is running */
+.js .reveal{opacity:0;translate:0 28px;transition:opacity .7s,translate .7s,transform .35s,box-shadow .35s}
+.js .reveal.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home"><i>M</i>Meridian</a>
+    <nav aria-label="Main">
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li class="drop"><button type="button">Study Destinations ▾</button><ul class="sub" data-dest-links></ul></li>
+        <li><a href="#courses">Courses</a></li>
+        <li class="drop"><button type="button">Services ▾</button><ul class="sub">
+          <li><a href="#services">All services</a></li><li><a href="#process">Admission process</a></li><li><a href="#scholarships">Scholarships</a></li><li><a href="#faq">FAQs</a></li></ul></li>
+        <li><a href="#universities">Universities</a></li>
+        <li><a href="#stories">Success Stories</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary header-cta" href="#contact">Free Consultation</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Study abroad consultancy</span>
+      <h1>Your Global Education Journey <em>Starts Here.</em></h1>
+      <p>One counsellor, one clear plan. We help you choose the right course, apply with confidence, secure your visa and settle into your new city.</p>
+      <div class="actions">
+        <a class="btn primary" href="#destinations">Explore Destinations</a>
+        <a class="btn ghost" href="#contact">Book Free Consultation</a>
+      </div>
+      <div class="countries"><span>🇬🇧 UK</span><span>🇨🇦 Canada</span><span>🇦🇺 Australia</span><span>🇩🇪 Germany</span><span>🇺🇸 USA</span><span>🇮🇪 Ireland</span></div>
+    </div>
+    <div class="art reveal">
+      <img class="main" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1000&h=1150&fit=crop&q=75" alt="Graduates throwing their caps in front of a city skyline">
+      <div class="float glass f1"><span class="ico" data-icon="cap"></span><span><b>Offer received</b>MSc Data Science · UK</span></div>
+      <div class="float glass f2"><span class="ico" data-icon="passport"></span><span><b>Visa approved</b>Study permit · Canada</span></div>
+      <div class="float glass f3"><span class="ico" data-icon="calendar"></span><span><b>Counselling session</b>Tomorrow, 11:00</span></div>
+      <div class="float glass f4"><span class="ico" data-icon="award"></span><span><b>Scholarship alert</b>Applications open</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Our numbers">
+  <div class="wrap">
+    <div class="grid">
+      <div class="card stat reveal"><b data-count="2500" data-suffix="+">2,500+</b><span>Students guided</span></div>
+      <div class="card stat reveal"><b data-count="150" data-suffix="+">150+</b><span>University partners</span></div>
+      <div class="card stat reveal"><b data-count="12">12</b><span>Countries covered</span></div>
+      <div class="card stat reveal"><b data-count="95" data-suffix="%">95%</b><span>Visa success rate</span></div>
+    </div>
+    <p class="note">Sample figures. Replace with your verified numbers before publishing.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div class="collage reveal">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900&h=1000&fit=crop&q=75" alt="Students working together in a library">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=500&fit=crop&q=75" alt="A student writing an application">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">About us</span>
+      <h2>Guidance that starts with you, not a brochure</h2>
+      <p style="margin-top:18px;color:var(--muted)">Meridian Global Education helps students and families make a major decision with clear information and honest advice.</p>
+      <ul class="ticks">
+        <li><div><b>Our mission</b><br>To make international study understandable and achievable for every serious student.</div></li>
+        <li><div><b>Our vision</b><br>A generation of graduates who study where they can do their best work.</div></li>
+        <li><div><b>Experienced counsellors</b><br>Advice matched to your grades, budget and career goals.</div></li>
+      </ul>
+      <a class="btn primary" href="#contact">Talk to a counsellor</a>
+    </div>
+  </div>
+</section>
+
+<section class="tinted" id="destinations">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Study destinations</span><h2>Where could you study next?</h2><p>Compare popular destinations by study options and courses.</p></div>
+    <div class="chips" data-filter="dest" role="group" aria-label="Filter destinations"></div>
+    <div class="grid" id="dest"></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Our services</span><h2>Support from first question to first semester</h2></div>
+    <div class="grid" id="svc"></div>
+  </div>
+</section>
+
+<section class="tinted" id="courses">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Courses &amp; programs</span><h2>Find the level that fits your goal</h2></div>
+    <div class="chips" data-filter="course" role="group" aria-label="Filter courses"></div>
+    <div class="grid" id="course"></div>
+  </div>
+</section>
+
+<section id="universities">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">University partners</span><h2>A network built around your options</h2></div>
+    <div class="rail" id="unis" tabindex="0" aria-label="Universities, scroll sideways"></div>
+    <p class="note">These are sample university names. Add only institutions you actually partner with, with their permission to use logos.</p>
+  </div>
+</section>
+
+<section class="tinted" id="process">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Admission process</span><h2>Nine clear steps to your new campus</h2></div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Why choose us</span><h2>What you can expect from us</h2></div>
+    <div class="grid" id="whyg"></div>
+  </div>
+</section>
+
+<section class="dark" id="stories">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Success stories</span><h2>From application to arrival</h2><p>Sample stories showing the layout. Replace them with real testimonials, shared with each student's consent.</p></div>
+    <div class="rail" id="quotes" tabindex="0" aria-label="Student testimonials"></div>
+    <div class="arrows"><button type="button" data-slide="-1" aria-label="Previous story">←</button><button type="button" data-slide="1" aria-label="Next story">→</button></div>
+    <div class="split" style="margin-top:48px">
+      <div class="video reveal"><span class="badge">Video testimonial</span><h3>Your student's story goes here</h3><button class="btn accent" type="button" data-info="video">▶ Watch story</button></div>
+      <div class="reveal"><h3 style="font-size:1.8rem">Every admission has a story</h3><p style="margin-top:14px;opacity:.85">Show the course, university and country, the challenge the student faced, and how your team helped. Specific stories build more trust than general praise.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="scholarships">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Scholarships</span>
+      <h2>Make your ambition more affordable</h2>
+      <p style="margin-top:18px;color:var(--muted)">Scholarships differ by country, university and course. We help you find the ones you can realistically apply for and prepare a strong application.</p>
+      <ul class="ticks">
+        <li><div><b>Opportunities</b><br>Merit, need-based, government and university awards.</div></li>
+        <li><div><b>Eligibility</b><br>Usually based on grades, English score, profile and deadlines.</div></li>
+        <li><div><b>Financial support</b><br>Budget planning, education loan guidance and application help.</div></li>
+      </ul>
+      <a class="btn accent" href="#contact">Check My Eligibility</a>
+    </div>
+    <img class="reveal" loading="lazy" style="width:100%;height:480px;border-radius:var(--r)" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=900&h=1000&fit=crop&q=75" alt="Shelves of books in a university library">
+  </div>
+</section>
+
+<section id="consult">
+  <div class="wrap">
+    <div class="cta split reveal">
+      <div>
+        <span class="eyebrow">Free consultation</span>
+        <h2>Bring your questions. Leave with a plan.</h2>
+        <p style="margin:18px 0 28px;color:var(--muted)">A one-to-one conversation about your goals, budget and timeline, with no obligation.</p>
+        <a class="btn primary" href="#contact">Book Consultation</a>
+        <div class="countries"><span>✓ No fee for the first session</span><span>✓ Online or in person</span><span>✓ Honest advice</span></div>
+      </div>
+      <div class="counsellor">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&h=900&fit=crop&q=75" alt="A counsellor smiling in an office">
+        <div class="cal glass" aria-hidden="true"><b>📅 Pick your day</b><div class="days" id="days"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tinted" id="blog">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Blog &amp; updates</span><h2>Read before you apply</h2></div>
+    <div class="chips" data-filter="blog" role="group" aria-label="Filter articles"></div>
+    <div class="grid" id="blogg"></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap split" style="align-items:start">
+    <div class="head reveal"><span class="eyebrow">FAQ</span><h2>Questions students ask us</h2><p>Still unsure? <a class="more" href="#contact">Ask a counsellor</a></p></div>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<section class="tinted" id="contact">
+  <div class="wrap split" style="align-items:start">
+    <div class="reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's plan your journey</h2>
+      <ul class="ticks">
+        <li><div><b>Office</b><br><span data-cfg="address"></span></div></li>
+        <li><div><b>Phone</b><br><span data-cfg="phone"></span></div></li>
+        <li><div><b>Email</b><br><span data-cfg="email"></span></div></li>
+      </ul>
+      <button class="btn primary" type="button" data-wa>Chat on WhatsApp</button>
+      <iframe id="map" title="Office location on Google Maps" loading="lazy"></iframe>
+    </div>
+    <form class="card reveal" id="form" novalidate>
+      <label>Full name<input name="name" autocomplete="name" required><span class="err"></span></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" required><span class="err"></span></label>
+      <label>Preferred destination<select name="destination" required><option value="">Choose a country</option></select><span class="err"></span></label>
+      <label class="full">Interested course<input name="course" required placeholder="e.g. MBA, Nursing, Computer Science"><span class="err"></span></label>
+      <label class="full">Message<textarea name="message" rows="4"></textarea><span class="err"></span></label>
+      <button class="btn primary full" type="submit">Request Free Consultation</button>
+      <div class="status" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="#home"><i>M</i>Meridian</a>
+        <p>Personal guidance for students planning to study abroad.</p>
+        <form class="news" id="news" novalidate style="display:flex;padding:0">
+          <input type="email" aria-label="Email for newsletter" placeholder="Your email" required>
+          <button class="btn accent" type="submit">Subscribe</button>
+        </form>
+        <p id="newsmsg" role="status" style="margin-top:10px"></p>
+      </div>
+      <div><h3>Explore</h3><ul><li><a href="#about">About us</a></li><li><a href="#courses">Courses</a></li><li><a href="#universities">Universities</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h3>Destinations</h3><ul data-dest-links></ul></div>
+      <div><h3>Get in touch</h3><ul><li data-cfg="address"></li><li data-cfg="phone"></li><li data-cfg="email"></li><li><button type="button" data-info="social">Instagram</button> · <button type="button" data-info="social">Facebook</button> · <button type="button" data-info="social">LinkedIn</button></li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="year"></span> Meridian Global Education. All rights reserved.</span><button type="button" data-info="privacy">Privacy Policy</button><button type="button" data-info="terms">Terms &amp; Conditions</button></div>
+  </div>
+</footer>
+
+<div class="tools">
+  <div class="swatches glass" id="swatches" hidden></div>
+  <button class="fab glass" type="button" id="themeBtn" aria-label="Change colour theme" aria-expanded="false">🎨</button>
+  <button class="fab wa" type="button" data-wa aria-label="Chat on WhatsApp">Chat</button>
+</div>
+
+<dialog id="modal"><h3></h3><p></p><form method="dialog" style="display:block;padding:0"><button class="btn primary">Close</button></form></dialog>
+
+<script>
+/* ========= EDIT YOUR DETAILS HERE ========= */
+const CONFIG = {
+  address: "Your office address",
+  phone: "Your phone number",
+  email: "hello@example.com",
+  whatsapp: "",      // digits only with country code, e.g. "97400000000"
+  mapQuery: "",      // your address as typed into Google Maps
+  formEndpoint: ""   // URL that receives form posts (Formspree, your own API, etc.)
+};
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const img = (id, w = 600, h = 420) => `https://images.unsplash.com/photo-${id}?w=${w}&h=${h}&fit=crop&q=70`;
+document.documentElement.classList.add("js");
+
+const ICONS = {
+  compass:'<circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/>',
+  cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5M22 9v6"/>',
+  book:'<path d="M12 6c-2-2-6-2-9-1v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zv14"/>',
+  file:'<path d="M14 3H6v18h12V7zv4h4M9 13h6M9 17h6"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/>',
+  passport:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/>',
+  award:'<circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/>',
+  wallet:'<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12.5h2M3 10h18"/>',
+  plane:'<path d="M21 4 3 11l7 3 3 7z"/><path d="m10 14 11-10"/>',
+  home:'<path d="m3 11 9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-7 13-7 13 0M16 5a3.5 3.5 0 0 1 0 7M18 15c3 .7 3.500 2.500 3.500 5"/>',
+  calendar:'<rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18"/>'
+};
+const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+
+/* [name, region, photo, opportunities, popular courses, badge] */
+const DEST = [
+ ["United Kingdom","Europe","1513635269975-59663e0ac1ad","Focused degrees, many one-year master's programs.","Business, Law, Data Science","1-year master's"],
+ ["Canada","Americas","1517935706615-2717063c2225","Practical programs with co-op options.","IT, Engineering, Healthcare","Co-op options"],
+ ["Australia","Asia-Pacific","1506973035872-a4ec16b8e8d9","Research strength and a vibrant student life.","Nursing, IT, Hospitality","Student cities"],
+ ["Germany","Europe","1467269204594-9661b134dd2b","Low-tuition public universities and strong industry links.","Engineering, Automotive, Science","Low tuition"],
+ ["United States","Americas","1485738422979-f5c462d49f74","Wide choice and flexible majors.","Computer Science, MBA, Media","Flexible majors"],
+ ["Ireland","Europe","1549918864-48ac978761a4","English-speaking, with a growing tech sector.","Pharma, Software, Finance","Tech hub"],
+ ["New Zealand","Asia-Pacific","1507699622108-4be3abd695ad","Supportive campuses and applied learning.","Agriculture, Tourism, Design","Applied learning"],
+ ["France","Europe","1502602898657-3e91760cbb34","Respected business and design schools.","Management, Fashion, Culinary","Business schools"],
+ ["Other destinations","Europe","1488646953014-85cb44e25828","Netherlands, Sweden, Singapore, UAE and more.","Ask us about your subject","Explore more"]
+];
+const SERVICES = [
+ ["compass","Career Counselling","Turn your strengths and interests into a realistic direction."],
+ ["cap","University Selection","A shortlist of ambitious, realistic and safe choices."],
+ ["book","Course Selection","Compare modules, outcomes, fees and entry rules."],
+ ["file","Application Assistance","Statements, references and forms checked before you submit."],
+ ["check","Admission Support","Track offers, meet conditions and confirm your place."],
+ ["chat","IELTS / PTE Guidance","Choose the right test and plan your preparation."],
+ ["passport","Visa Assistance","Document checklists and interview preparation."],
+ ["award","Scholarship Guidance","Find awards you qualify for and meet their deadlines."],
+ ["wallet","Education Loan Assistance","Understand lender options and required paperwork."],
+ ["plane","Pre-Departure Guidance","Packing, banking, insurance and what to expect."],
+ ["home","Accommodation Assistance","Compare halls, shared homes and homestays."],
+ ["users","Post-Arrival Support","Help settling in during your first weeks."]
+];
+const COURSES = [
+ ["Undergraduate","Undergraduate Programs","Bachelor's degrees across business, science, arts and technology.","3–4 years"],
+ ["Postgraduate","Postgraduate Programs","Taught and research master's to specialise or change field.","1–2 years"],
+ ["Diploma","Diploma Programs","Career-focused study with practical training.","1–2 years"],
+ ["Doctoral","Doctoral Programs","PhD and professional doctorates with a research supervisor.","3–5 years"],
+ ["Professional","Professional Courses","Industry certifications and accredited qualifications.","Varies"],
+ ["Foundation","Foundation Programs","A bridge into degree study, including English support.","About 1 year"]
+];
+const UNIS = [["Northbridge University","United Kingdom","Business, Law"],["Maple Coast University","Canada","Computing, Health"],["Southern Cross Institute","Australia","Nursing, Hospitality"],["Rheinfeld Technical University","Germany","Engineering"],["Liffey College","Ireland","Pharma, Finance"],["Harbour State University","United States","MBA, Media"]];
+const STEPS = [["Free Consultation","Share your goals, grades and budget."],["Profile Evaluation","We review strengths, gaps and eligibility."],["Course & University Selection","Agree on a balanced shortlist."],["Document Preparation","Collect transcripts, statements and references."],["Application Submission","Apply ahead of each deadline."],["Offer Letter","Compare offers and accept the best fit."],["Visa Application","File a complete, accurate application."],["Pre-Departure Preparation","Arrange housing, funds and travel."],["International Arrival","Settle in with a clear first-week plan."]];
+const WHY = [["users","Experienced Counsellors","Talk to people who know the application cycle."],["compass","Personalised Guidance","Advice built around your profile."],["check","Transparent Process","Know the steps, costs and timelines up front."],["globe","Global University Network","Options across several countries."],["file","Application Support","Careful review of every document."],["passport","Visa Assistance","Organised preparation, without false promises."],["chat","Dedicated Student Support","One point of contact for your questions."]];
+const QUOTES = [["My shortlist finally made sense. I knew why each university was on it.","AS","Sample student A","MSc Data Science · Northbridge · UK"],["The visa checklist removed the guesswork and kept my family informed.","RK","Sample student B","Diploma in IT · Maple Coast · Canada"],["I received honest feedback on my statement and rewrote it with confidence.","FN","Sample student C","BSc Nursing · Southern Cross · Australia"],["They explained the language and funding requirements early, so nothing surprised me.","JD","Sample student D","MEng · Rheinfeld · Germany"]];
+/* [category, title, photo, summary, full text] */
+const BLOG = [
+ ["Study guides","How to shortlist universities","1523240795612-9a054b0db644","A simple way to balance ambition and safety.","List your must-haves first: subject, budget and country. Then pick a few ambitious, realistic and safe options, and check each official entry requirement."],
+ ["Visa updates","Getting your visa file ready","1488646953014-85cb44e25828","Start early and check official sources.","Visa rules change often. Confirm current requirements on the government website of your destination, and leave time for biometrics, medical checks and bank statements."],
+ ["Scholarships","Finding awards you can win","1521587760476-6c12a4b040da","Read eligibility before you write.","Check university and government scholarship pages. Note each deadline, confirm you meet the criteria, and tailor your statement to what the award values."],
+ ["University news","Intakes and deadlines","1513635269975-59663e0ac1ad","Plan backwards from your start date.","Many destinations have a main intake around September and others in January or February. Dates differ by university, so verify them on the course page."],
+ ["Career guidance","Choose a course with a career in mind","1516321318423-f06f85e504b3","Look beyond the course title.","Read the module list, ask about placements and accreditation, and look at the roles you want to see which skills employers request."],
+ ["Preparation tips","Your first month abroad","1522202176988-66273c2fd55f","Small preparations make arrival easier.","Keep key documents in your hand luggage, save emergency contacts, arrange a first week's accommodation and attend orientation."]
+];
+const FAQ = [
+ ["When should I start planning to study abroad?","Ideally 9 to 12 months before your intended intake, to leave time for tests, applications, funding and the visa."],
+ ["What do I need for admission?","Usually academic transcripts, a passport, an English test score, a statement of purpose and references. Each course sets its own requirements."],
+ ["How do you help me choose a university?","We compare your grades, budget, goals and preferred country, then agree a shortlist with a range of difficulty."],
+ ["Should I take IELTS or PTE?","Both are widely accepted. Check which tests your course and visa accept, then choose the format that suits you."],
+ ["Can I get a scholarship?","Many awards exist, but each has its own criteria and competition. We help you find relevant ones; none can be guaranteed."],
+ ["Can you guarantee my visa?","No. Only the immigration authority decides. We help you prepare a complete and accurate application."],
+ ["Do you help with education loans?","Yes, we explain the common options and documents. Lenders make the approval decision."],
+ ["Is the first consultation free?","Yes. Send the form below to request a session online or in person."]
+];
+
+$("#dest").innerHTML = DEST.map(([n,r,p,o,c,b]) => `<article class="card lift dest reveal" data-cat="${r}" id="d-${n.replace(/\s/g,"-")}">
+  <div class="shot"><img loading="lazy" src="${img(p)}" alt="${n}"><span class="glass">${b}</span></div>
+  <div class="body"><h3>${n}</h3><p>${o}</p><p><b>Popular:</b> ${c}</p><a class="more" href="#contact" data-pick="${n}">Read more</a></div></article>`).join("");
+$("#svc").innerHTML = SERVICES.map(([i,t,d]) => `<article class="card lift pad reveal"><span class="ico">${icon(i)}</span><h3>${t}</h3><p>${d}</p></article>`).join("");
+$("#course").innerHTML = COURSES.map(([c,t,d,l]) => `<article class="card lift pad reveal" data-cat="${c}"><span class="badge">${l}</span><h3>${t}</h3><p>${d}</p><p style="margin-top:14px"><a class="more" href="#contact" data-course="${t}">Enquire</a></p></article>`).join("");
+$("#unis").innerHTML = UNIS.map(([n,c,p]) => `<article class="card pad"><div class="crest">${n.split(" ").map(w=>w[0]).join("").slice(0,3)}</div><h3>${n}</h3><p>${c}</p><p style="margin-bottom:14px">Popular: ${p}</p><a class="more" href="#contact" data-course="${p} at ${n}">Explore University</a></article>`).join("");
+$("#steps").innerHTML = STEPS.map(([t,d]) => `<li class="card reveal"><h3>${t}</h3><p>${d}</p></li>`).join("");
+$("#whyg").innerHTML = WHY.map(([i,t,d]) => `<article class="card lift pad reveal"><span class="ico">${icon(i)}</span><h3>${t}</h3><p>${d}</p></article>`).join("");
+$("#quotes").innerHTML = QUOTES.map(([q,i,n,m]) => `<figure class="card quote"><blockquote>“${q}”</blockquote><figcaption class="who"><i>${i}</i><span><b>${n}</b><br>${m}</span></figcaption></figure>`).join("");
+$("#blogg").innerHTML = BLOG.map(([c,t,p,s],i) => `<article class="card lift dest reveal" data-cat="${c}"><div class="shot"><img loading="lazy" src="${img(p)}" alt=""><span class="glass">${c}</span></div><div class="body"><h3>${t}</h3><p>${s}</p><button type="button" class="more" data-post="${i}">Read article</button></div></article>`).join("");
+$("#faqs").innerHTML = FAQ.map(([q,a]) => `<details name="faq"><summary>${q}</summary><p>${a}</p></details>`).join("");
+$$("[data-dest-links]").forEach(ul => ul.innerHTML = DEST.slice(0,6).map(([n]) => `<li><a href="#d-${n.replace(/\s/g,"-")}">${n}</a></li>`).join(""));
+$$("[data-icon]").forEach(el => el.innerHTML = icon(el.dataset.icon));
+$$("[data-cfg]").forEach(el => el.textContent = CONFIG[el.dataset.cfg]);
+$("#form select").insertAdjacentHTML("beforeend", DEST.map(([n]) => `<option>${n}</option>`).join(""));
+$("#days").innerHTML = Array.from({length:28},(_,i)=>`<span class="${i===10?"on":""}">${i+1}</span>`).join("");
+$("#year").textContent = new Date().getFullYear();
+if (CONFIG.mapQuery) $("#map").src = `https://maps.google.com/maps?q=${encodeURIComponent(CONFIG.mapQuery)}&output=embed`;
+else $("#map").srcdoc = '<body style="margin:0;height:100vh;display:grid;place-items:center;background:#eceae6;font:600 15px system-ui;text-align:center">Google Map appears here once your address is added</body>';
+
+/* Filters */
+$$("[data-filter]").forEach(bar => {
+  const items = $$(`#${{dest:"dest",course:"course",blog:"blogg"}[bar.dataset.filter]} > *`);
+  const cats = ["All", ...new Set(items.map(i => i.dataset.cat))];
+  bar.innerHTML = cats.map((c,i) => `<button type="button" class="chip" aria-pressed="${!i}">${c}</button>`).join("");
+  bar.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    $$(".chip", bar).forEach(x => x.setAttribute("aria-pressed", x === b));
+    items.forEach(i => { i.hidden = b.textContent !== "All" && i.dataset.cat !== b.textContent; i.style.display = i.hidden ? "none" : ""; i.classList.add("in"); });
+  });
+});
+
+/* Header + mobile menu */
+const header = $("header"), burger = $(".burger");
+const onScroll = () => header.classList.toggle("scrolled", scrollY > 20);
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+const setMenu = open => { header.classList.toggle("open", open); burger.setAttribute("aria-expanded", open); burger.textContent = open ? "✕" : "☰"; };
+burger.onclick = () => setMenu(!header.classList.contains("open"));
+$("#menu").addEventListener("click", e => { if (e.target.closest("a")) { setMenu(false); document.activeElement.blur(); } });
+addEventListener("keydown", e => { if (e.key === "Escape") { setMenu(false); $("#swatches").hidden = true; } });
+
+/* Scroll reveal + counters */
+const seen = new IntersectionObserver(es => es.forEach((e,n) => {
+  if (!e.isIntersecting) return;
+  e.target.style.transitionDelay = `${Math.min(n,5)*70}ms`;
+  e.target.classList.add("in"); seen.unobserve(e.target);
+  setTimeout(() => e.target.style.transitionDelay = "", 1200);
+}), {threshold:.08});
+$$(".reveal").forEach(el => seen.observe(el));
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const counter = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  counter.unobserve(e.target);
+  if (calm) return;
+  const el = e.target, end = +el.dataset.count, start = performance.now();
+  const tick = t => { const k = Math.min((t-start)/1400, 1); el.textContent = Math.round(end*(1-(1-k)**3)).toLocaleString("en") + (el.dataset.suffix||""); if (k<1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}));
+$$("[data-count]").forEach(el => counter.observe(el));
+
+/* Carousel */
+$$("[data-slide]").forEach(b => b.onclick = () => { const r = $("#quotes"); r.scrollBy({left: +b.dataset.slide * (r.firstElementChild.offsetWidth + 22), behavior: calm ? "auto" : "smooth"}); });
+
+/* Popups */
+const modal = $("#modal");
+const show = (title, text) => { $("h3", modal).textContent = title; $("p", modal).textContent = text; modal.showModal(); };
+const INFO = {
+  video:["Video coming soon","Add a student's video (with their consent) to show it here."],
+  social:["Social profiles","Add your social media links to connect these buttons."],
+  privacy:["Privacy Policy","Add your policy here: what you collect through the forms, why, how long you keep it and how people can ask you to delete it. Have it reviewed for your country."],
+  terms:["Terms & Conditions","Add your service terms here: fees, refunds, responsibilities, and that admission and visa decisions rest with universities and governments."]
+};
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-info],[data-post],[data-wa],[data-pick],[data-course]"); if (!t) return;
+  const d = t.dataset;
+  if (d.info) show(...INFO[d.info]);
+  if (d.post) show(BLOG[d.post][1], BLOG[d.post][4]);
+  if (d.pick && !d.pick.startsWith("Other")) $("#form select").value = d.pick;
+  if (d.course) $('#form [name="course"]').value = d.course;
+  if ("wa" in d) CONFIG.whatsapp
+    ? open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("Hello, I'd like a free study abroad consultation.")}`, "_blank", "noopener")
+    : show("WhatsApp not set up yet", "Add your WhatsApp number in the CONFIG section of this file.");
+});
+
+/* Contact form */
+const form = $("#form"), statusBox = $(".status", form);
+const validate = el => {
+  const v = el.value.trim();
+  let msg = "";
+  if (el.required && !v) msg = "This field is required.";
+  else if (el.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) msg = "Enter a valid email address.";
+  else if (el.type === "tel" && (!/^\+?[\d\s()-]+$/.test(v) || v.replace(/\D/g,"").length < 7)) msg = "Enter a valid phone number.";
+  el.setAttribute("aria-invalid", !!msg);
+  el.nextElementSibling.textContent = msg;
+  return !msg;
+};
+form.addEventListener("input", e => { if (e.target.getAttribute("aria-invalid") === "true") validate(e.target); });
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  statusBox.textContent = "";
+  const bad = $$("input,select,textarea", form).filter(el => !validate(el));
+  if (bad.length) return bad[0].focus();
+  if (!CONFIG.formEndpoint) { statusBox.textContent = "Your details look good, but they were NOT sent: this form is not connected yet."; return; }
+  const btn = $("[type=submit]", form);
+  btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    const res = await fetch(CONFIG.formEndpoint, {method:"POST", body:new FormData(form), headers:{Accept:"application/json"}});
+    if (!res.ok) throw new Error(res.status);
+    form.reset(); statusBox.textContent = "Thank you. We have received your request and will contact you soon.";
+  } catch { statusBox.textContent = "Sorry, your request could not be sent. Please try again or contact us by phone."; }
+  btn.disabled = false; btn.textContent = "Request Free Consultation";
+});
+$("#news").addEventListener("submit", e => {
+  e.preventDefault();
+  const input = $("input", e.target);
+  $("#newsmsg").textContent = input.value && input.checkValidity() ? "Newsletter sign-up is not connected yet, so you have not been subscribed." : "Enter a valid email address.";
+});
+
+/* Theme switcher */
+const THEMES = {corporate:"Modern Corporate",soft:"Soft Luxury",earth:"Warm Earth",luxury:"Luxury",nature:"Nature",minimal:"Minimal",ocean:"Ocean",creative:"Creative",fresh:"Fresh",elegant:"Elegant"};
+const sw = $("#swatches"), themeBtn = $("#themeBtn");
+const setTheme = k => { document.documentElement.dataset.theme = k; $$("button", sw).forEach(b => b.setAttribute("aria-pressed", b.dataset.t === k)); try { localStorage.setItem("theme", k); } catch {} };
+sw.innerHTML = Object.entries(THEMES).map(([k,n]) => `<button type="button" data-t="${k}" data-theme="${k}" title="${n}" aria-label="${n}" style="background:linear-gradient(135deg,var(--p) 50%,var(--a) 50%)"></button>`).join("");
+/* the corporate swatch needs explicit colours so it does not inherit the current theme */
+$('[data-t="corporate"]', sw).style.background = "linear-gradient(135deg,#14284b 50%,#f26a21 50%)";
+sw.onclick = e => e.target.dataset.t && setTheme(e.target.dataset.t);
+themeBtn.onclick = () => { sw.hidden = !sw.hidden; themeBtn.setAttribute("aria-expanded", !sw.hidden); };
+let saved; try { saved = localStorage.getItem("theme"); } catch {}
+setTheme(THEMES[saved] ? saved : "corporate");
+</script>
+</body>
+</html>

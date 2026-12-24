@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyfly Consult | Study Abroad Consultancy</title>
+<meta name="description" content="Personal study-abroad guidance: university selection, applications, visas and arrival support.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Skyfly Consult">
+<meta property="og:description" content="Your global education journey starts here.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200&h=630&fit=crop&q=75">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#14284b">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ---------- Themes: add a new one by adding one line here and one in THEMES ---------- */
+:root{--p:#14284b;--a:#f26a21;--on-a:#1b1206}
+[data-theme=earth]{--p:#8f3f27;--a:#9caf88;--on-a:#16200f}
+[data-theme=luxury]{--p:#6d1a36;--a:#e8d3a2;--on-a:#2a1d05}
+[data-theme=nature]{--p:#1f4d36;--a:#e59aa4;--on-a:#2b0c11}
+[data-theme=minimal]{--p:#111111;--a:#e9e2d3;--on-a:#111111}
+[data-theme=ocean]{--p:#0d5257;--a:#ff7f6e;--on-a:#2c0a05}
+[data-theme=creative]{--p:#47267a;--a:#ffd23f;--on-a:#251c00}
+[data-theme=soft]{--p:#5c4033;--a:#dca7a7;--on-a:#2a1212}
+[data-theme=fresh]{--p:#2b3138;--a:#8fdcbc;--on-a:#08251a}
+[data-theme=elegant]{--p:#4a5124;--a:#f0e6c2;--on-a:#262205}
+
+:root{--dark:color-mix(in srgb,var(--p) 42%,#03050a);--light:#fff;--mist:#f3f3f5;--ink:#10131a;--muted:#5b606c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 16px/1.65 Manrope,system-ui,sans-serif;background:var(--light);color:var(--ink);overflow-x:clip}
+img{max-width:100%;display:block;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{font-weight:300;line-height:1.14;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.4vw,5.4rem);font-weight:200}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+h3{font-size:1.2rem;font-weight:500}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+section{padding:clamp(72px,10vw,130px) 0;position:relative}
+.dark{background:var(--dark);color:#fff}
+.mist{background:var(--mist)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.head p{max-width:380px;color:var(--muted)}
+.dark .head p{color:#ffffffb8}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 24px;border:1px solid currentColor;font-weight:600;font-size:.92rem;position:relative;isolation:isolate;transition:color .3s,border-color .3s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--a);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.btn:hover{color:var(--on-a);border-color:var(--a)}
+.btn:hover::before{transform:scaleX(1)}
+.btn svg{transition:transform .3s}
+.btn:hover svg{transform:translateX(4px)}
+.solid{background:var(--a);border-color:var(--a);color:var(--on-a)}
+.solid::before{background:#fff}
+.solid:hover{border-color:#fff;color:#10131a}
+
+body>header{position:fixed;inset:0 0 auto;z-index:50;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+body>header.scrolled,body>header.open{background:#fff;color:var(--ink);box-shadow:0 1px 0 #0001,0 10px 30px -20px #0005}
+.bar{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.35rem;letter-spacing:-.03em;margin-right:auto}
+.logo i{width:34px;height:34px;background:var(--a);color:var(--on-a);display:grid;place-items:center;font-style:normal}
+.menu{display:flex;gap:28px;font-size:.9rem;font-weight:500}
+.menu a{padding:8px 0;background:linear-gradient(var(--a),var(--a)) left bottom/0 2px no-repeat;transition:background-size .3s}
+.menu a:hover{background-size:100% 2px}
+.header-cta{min-height:44px;padding:0 18px}
+.iconbtn{width:44px;height:44px;display:grid;place-items:center}
+.burger{display:none}
+@media(max-width:940px){
+  .burger{display:grid}
+  .bar{gap:10px}
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:#fff;color:var(--ink);padding:8px 24px 24px;box-shadow:0 20px 30px -20px #0005}
+  .menu a{padding:14px 0;font-size:1.05rem}
+  header.open .menu{display:flex}
+  .header-cta{display:none}
+}
+
+.hero{height:max(620px,100svh);padding:0;display:flex;align-items:flex-end;color:#fff;background:var(--dark);overflow:hidden}
+.slide{position:absolute;inset:0;width:100%;height:100%;opacity:0;transform:scale(1.08);transition:opacity 1.2s,transform 7s linear}
+.slide.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#000a,transparent 22%),linear-gradient(90deg,color-mix(in srgb,var(--dark) 82%,transparent),transparent 75%),linear-gradient(transparent 40%,var(--dark))}
+.hero .wrap{position:relative;z-index:1;padding-bottom:56px}
+.hero h1{max-width:850px}
+.hero p{font-size:1.15rem;margin:20px 0 32px;color:#ffffffd0;max-width:460px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
+.tabs button{text-align:left;color:#ffffff90;font-size:.88rem;font-weight:600;padding-top:16px;position:relative;border-top:1px solid #ffffff40}
+.tabs button.on{color:#fff}
+.tabs button.on::before{content:"";position:absolute;left:0;top:-2px;height:3px;width:100%;background:var(--a);transform-origin:left;animation:fill 6s linear}
+@keyframes fill{from{transform:scaleX(0)}}
+
+#say{font-size:clamp(1.7rem,3.6vw,3rem);font-weight:300;line-height:1.35;max-width:940px}
+#say span{opacity:.18;transition:opacity .3s}
+#say span.lit{opacity:1}
+.stats{display:flex;flex-wrap:wrap;gap:24px 72px;margin-top:64px}
+.stats b{display:block;font-size:3rem;font-weight:200;color:var(--a);line-height:1.1}
+.stats span{font-size:.88rem;color:#ffffffb0}
+.note{font-size:.8rem;opacity:.6;margin-top:24px}
+
+.pillar{min-height:78vh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:80px 24px}
+.pillar+.pillar{border-top:1px solid #ffffff14}
+.word{position:relative;display:inline-block;font-size:clamp(4.6rem,15vw,11rem);font-weight:200;line-height:1.1;letter-spacing:-.04em;isolation:isolate}
+.orb{position:absolute;z-index:-1;width:1.15em;height:1.15em;border-radius:50%;left:-.35em;top:-.05em;background:radial-gradient(circle at 30% 30%,#fff 0,var(--a) 14%,color-mix(in srgb,var(--p) 80%,#000) 55%,transparent 72%);filter:blur(2px);opacity:.85;animation:float 7s ease-in-out infinite}
+.pillar:nth-child(2) .orb{left:auto;right:-.35em;background:conic-gradient(from 40deg,var(--a),transparent,var(--p),transparent,var(--a));mask:radial-gradient(circle,transparent 45%,#000 48% 66%,transparent 70%)}
+.pillar:nth-child(3) .orb{left:42%;top:-.4em;background:radial-gradient(circle at 70% 25%,var(--a),color-mix(in srgb,var(--a) 20%,transparent) 45%,transparent 70%)}
+@keyframes float{50%{transform:translateY(-22px) rotate(25deg)}}
+.pillar p{color:#ffffffb8;margin:16px auto 28px;max-width:400px}
+
+.grid{display:grid;gap:24px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+/* Destination cards: full photo with the details on top */
+.case{position:relative;aspect-ratio:4/5;overflow:hidden;color:#fff;background:var(--dark);isolation:isolate}
+.case img{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:transform .9s}
+.case::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 35%,color-mix(in srgb,var(--dark) 94%,transparent))}
+.case::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--a);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.case:hover img,.case:focus-visible img{transform:scale(1.09)}
+.case:hover::after,.case:focus-visible::after{transform:scaleX(1)}
+.case .tag{position:absolute;top:16px;left:16px;background:#fff;color:var(--ink);font-size:.75rem;font-weight:700;padding:6px 12px}
+.case .info{position:absolute;left:24px;right:24px;bottom:24px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:4px 16px}
+.case h3{font-size:1.55rem;font-weight:400}
+.case p{grid-column:1;font-size:.88rem;color:#ffffffc8}
+.case .go{grid-column:2;grid-row:1/3;width:46px;height:46px;display:grid;place-items:center;border:1px solid #ffffff80;transition:.3s}
+.case:hover .go{background:var(--a);border-color:var(--a);color:var(--on-a);transform:rotate(-45deg)}
+.center{text-align:center;margin-top:48px}
+
+/* Service cards */
+.tile{background:#fff;padding:32px 28px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;isolation:isolate;border:1px solid #0000000f;transition:color .4s,transform .35s,box-shadow .35s}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(140deg,var(--p),var(--dark));translate:0 101%;transition:translate .45s cubic-bezier(.6,0,.2,1)}
+.tile:hover{color:#fff;transform:translateY(-8px);box-shadow:0 30px 50px -30px #0008}
+.tile:hover::before{translate:0 0}
+.tile .ico{width:60px;height:60px;display:grid;place-items:center;background:var(--a);color:var(--on-a);margin-bottom:20px}
+.tile .ico svg{width:28px;height:28px}
+.tile .num{position:absolute;top:22px;right:26px;font-size:2.6rem;font-weight:200;opacity:.18}
+.tile p{color:var(--muted);font-size:.94rem;transition:color .4s}
+.tile:hover p{color:#ffffffc4}
+.tile .more{margin-top:14px;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.86rem;align-self:flex-start}
+.tile .more svg{transition:transform .3s}
+.tile:hover .more{color:var(--a)}
+.tile:hover .more svg{transform:translateX(6px)}
+
+/* Gallery */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips button{min-height:44px;padding:0 20px;border:1px solid #ffffff38;font-weight:600;font-size:.88rem;transition:.3s}
+.chips button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--on-a)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;grid-auto-flow:dense;gap:14px}
+.shot{position:relative;overflow:hidden;padding:0;background:#ffffff10;color:#fff;text-align:left}
+.shot.big{grid-column:span 2;grid-row:span 2}
+.shot.wide{grid-column:span 2}
+.shot img{width:100%;height:100%;transition:transform .9s,filter .4s}
+.shot span{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:36px 18px 16px;font-weight:600;font-size:.9rem;background:linear-gradient(transparent,#000c);opacity:0;translate:0 14px;transition:.35s}
+.shot:hover img,.shot:focus-visible img{transform:scale(1.08)}
+.shot:hover span,.shot:focus-visible span{opacity:1;translate:0 0}
+@media(hover:none){.shot span{opacity:1;translate:0 0}}
+@media(max-width:860px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
+@media(max-width:480px){.gallery{gap:8px;grid-auto-rows:140px}.shot span{font-size:.75rem;padding:24px 10px 10px}.shot span svg{display:none}}
+#lightbox{width:min(1100px,100% - 24px);padding:0;background:var(--dark);color:#fff;max-height:92vh}
+#lightbox img{width:100%;max-height:72vh;object-fit:contain;background:#000}
+#lightbox .foot{display:flex;align-items:center;gap:8px;padding:12px}
+#lightbox .foot p{margin:0 auto 0 6px;color:#fff;font-weight:600;font-size:.9rem}
+#lightbox .btn{width:48px;min-height:48px;padding:0}
+
+.glow{overflow:hidden;text-align:center}
+.glow::before{content:"";position:absolute;width:min(620px,110vw);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;border-radius:50%;box-shadow:inset 0 0 90px color-mix(in srgb,var(--a) 55%,transparent),0 0 120px color-mix(in srgb,var(--p) 90%,transparent);animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{scale:1.06}}
+.glow .wrap{position:relative}
+.glow h2 b{font-weight:400;color:var(--a)}
+.glow p{margin:20px auto 30px;max-width:380px;color:#ffffffc0}
+
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(380px,85%);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;scrollbar-width:none}
+.quote{scroll-snap-align:start;position:relative;background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #ffffff1f;border-top:3px solid var(--a);padding:32px;display:flex;flex-direction:column;gap:28px;transition:transform .35s,background .35s}
+.quote:hover{transform:translateY(-6px);background:linear-gradient(160deg,#ffffff24,#ffffff08)}
+.quote::after{content:"”";position:absolute;top:4px;right:22px;font-size:6rem;line-height:1;color:var(--a);opacity:.35}
+.quote blockquote{font-size:1.3rem;font-weight:300;flex:1;padding-right:24px}
+.quote figcaption{display:flex;gap:14px;align-items:center;font-size:.85rem;color:#ffffffa0}
+.quote figcaption i{width:48px;height:48px;flex:none;display:grid;place-items:center;background:var(--a);color:var(--on-a);font-style:normal;font-weight:700}
+.quote figcaption b{display:block;color:#fff}
+.rail{padding-top:6px}
+.arrows{display:flex;gap:10px}
+.arrows .btn{width:52px;padding:0}
+
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+.split>*{min-width:0}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:48px}}
+details{border-bottom:1px solid #0000001c}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:600;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .3s}
+details[open] summary svg{transform:rotate(45deg)}
+details p{padding-bottom:22px;color:var(--muted)}
+
+.lines{list-style:none;display:grid;gap:14px;margin:32px 0}
+.lines li{display:flex;gap:14px;align-items:center;color:#ffffffd0}
+.lines svg{color:var(--a)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;background:#fff;color:var(--ink);padding:clamp(22px,4vw,40px)}
+label{font-weight:600;font-size:.82rem}
+.full{grid-column:1/-1}
+input,select,textarea{display:block;width:100%;padding:10px 0;border:0;border-bottom:1px solid #0000002e;border-radius:0;background:none}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--p);box-shadow:0 2px 0 var(--a)}
+[aria-invalid=true]{border-color:#c62828}
+.err{color:#b3261e;font-size:.78rem;display:block;min-height:1.3em}
+.status{grid-column:1/-1;background:var(--mist);padding:14px;font-weight:600}
+.status:empty{display:none}
+form .btn{background:var(--dark);border-color:var(--dark);color:#fff}
+form .btn:hover{color:var(--on-a);border-color:var(--a)}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+
+footer{background:#000;color:#ffffffa6;padding:56px 0 32px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 36px;align-items:center}
+footer .logo{color:#fff}
+footer a:hover,footer button:hover{color:var(--a)}
+footer .legal{width:100%;border-top:1px solid #ffffff1f;padding-top:24px;display:flex;flex-wrap:wrap;gap:20px}
+footer .legal span{margin-right:auto}
+
+.tools{position:fixed;right:18px;bottom:18px;z-index:40;display:grid;gap:10px;justify-items:end}
+.fab{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--ink);box-shadow:0 8px 24px #0004}
+.fab.wa{background:#1f8f4d;color:#fff}
+.swatches{background:#fff;padding:12px;display:grid;grid-template-columns:repeat(5,34px);gap:8px;box-shadow:0 8px 30px #0004}
+.swatches button{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 1px #0003}
+.swatches button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+dialog{margin:auto;width:min(500px,100% - 32px);border:0;padding:32px;color:var(--ink)}
+dialog::backdrop{background:#000a;backdrop-filter:blur(5px)}
+dialog p{margin:12px 0 24px;color:var(--muted)}
+dialog form{display:block;padding:0}
+
+/* ---------- Loading screen (only when JavaScript runs) ---------- */
+#loader{display:none}
+.js #loader{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:22px;background:var(--dark);color:#fff;transition:translate .7s cubic-bezier(.7,0,.2,1),visibility .7s}
+.js #loader.done{translate:0 -100%;visibility:hidden}
+#loader svg{width:64px;height:64px;color:var(--a);animation:fly 1.4s ease-in-out infinite}
+#loader b{font-size:1.5rem;font-weight:300;letter-spacing:.08em}
+#loader i{width:180px;height:2px;background:#ffffff26;overflow:hidden}
+#loader i::after{content:"";display:block;height:100%;background:var(--a);transform-origin:left;animation:fill 1.4s ease-out forwards}
+@keyframes fly{0%{translate:-22px 14px;opacity:0}35%,65%{translate:0 0;opacity:1}100%{translate:22px -14px;opacity:0}}
+
+/* ---------- Falling windows in the hero ---------- */
+.rain{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.win{position:absolute;top:0;width:220px;background:#ffffffe8;color:var(--ink);box-shadow:0 20px 40px -18px #000a;translate:0 -130px;animation:fall 14s linear infinite;animation-delay:var(--d);left:var(--x);rotate:var(--r)}
+.win header{position:static;display:flex;gap:5px;padding:7px 10px;background:var(--p);color:#fff;box-shadow:none}
+.win header i{width:7px;height:7px;background:#fff6}
+.win header i:first-child{background:var(--a)}
+.win div{display:flex;gap:10px;align-items:center;padding:12px;font-size:.78rem;line-height:1.35}
+.win svg{width:26px;height:26px;color:var(--p)}
+.win b{display:block;font-size:.85rem}
+@keyframes fall{0%{translate:0 -130px;opacity:0}8%,85%{opacity:1}100%{translate:0 100svh;opacity:0}}
+@media(max-width:1200px){.win{width:150px;opacity:0}.win div{padding:8px;font-size:.66rem}.win b{font-size:.72rem}.win svg{display:none}.win:nth-child(n+3){display:none}.rain{height:38%}@keyframes fall{0%{translate:0 -100px;opacity:0}15%,75%{opacity:.95}100%{translate:0 38svh;opacity:0}}}
+
+/* ---------- Water ---------- */
+#water{position:fixed;inset:0;width:100%;height:100%;z-index:45;pointer-events:none}
+#waterphoto{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}
+#waterphoto.ready{opacity:1}
+
+/* ---------- Mouse-following nodes ---------- */
+#nodes{position:fixed;inset:0;width:100%;height:100%;z-index:60;pointer-events:none}
+
+.js .reveal{opacity:0;translate:0 36px;transition:opacity .8s,translate .8s,transform .35s,box-shadow .35s}
+.js .reveal.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){.rain,#nodes,#water,#waterphoto,.js #loader{display:none}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;translate:none}#say span{opacity:1}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+<div id="loader" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l7 3 3 7zM10 14 21 4"/></svg><b>Skyfly Consult</b><i></i></div>
+<canvas id="water" aria-hidden="true"></canvas>
+<canvas id="nodes" aria-hidden="true"></canvas>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l7 3 3 7zM10 14 21 4"/></svg></i>Skyfly Consult</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#about">About</a><a href="#destinations">Destinations</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#stories">Stories</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn header-cta" href="#contact">Free Consultation <span data-icon="arrow"></span></a>
+    <button class="iconbtn burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu" data-icon="menu"></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <img class="slide on" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1800&q=75" alt="Graduates throwing their caps">
+  <img class="slide" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1800&q=75" alt="Students working together in a library">
+  <img class="slide" src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1800&q=75" alt="London from above">
+  <canvas id="waterphoto" aria-hidden="true"></canvas>
+  <div class="rain" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Your global education journey starts here.</h1>
+    <p>Honest guidance from first question to first semester.</p>
+    <div class="actions">
+      <a class="btn solid" href="#contact">Book Free Consultation <span data-icon="calendar"></span></a>
+      <a class="btn" href="#destinations">Explore Destinations <span data-icon="arrow"></span></a>
+    </div>
+    <div class="tabs"><button type="button" class="on">Graduate</button><button type="button">Learn</button><button type="button">Arrive</button></div>
+  </div>
+</section>
+
+<section class="dark statement" id="about">
+  <div class="wrap">
+    <p id="say">We believe the right university can change a life. We help you find it, apply with confidence and get there ready.</p>
+    <div class="stats">
+      <div><b>2,500+</b><span>Students guided</span></div><div><b>150+</b><span>University partners</span></div><div><b>12</b><span>Countries</span></div><div><b>95%</b><span>Visa success</span></div>
+    </div>
+    <p class="note">Sample figures. Replace with verified numbers.</p>
+  </div>
+</section>
+
+<div class="dark">
+  <div class="pillar"><div class="reveal"><h2 class="word"><span class="orb"></span>Explore</h2><p>Courses and countries matched to your goals and budget.</p><a class="btn" href="#destinations">See destinations <span data-icon="arrow"></span></a></div></div>
+  <div class="pillar"><div class="reveal"><h2 class="word"><span class="orb"></span>Apply</h2><p>Strong applications, checked before they are sent.</p><a class="btn" href="#services">How we help <span data-icon="arrow"></span></a></div></div>
+  <div class="pillar"><div class="reveal"><h2 class="word"><span class="orb"></span>Fly</h2><p>Visa, housing and arrival, planned step by step.</p><a class="btn" href="#contact">Start your plan <span data-icon="arrow"></span></a></div></div>
+</div>
+
+<section id="destinations">
+  <div class="wrap">
+    <div class="head reveal"><h2>Destinations</h2><p>Six favourites. We also guide students to Germany, Ireland, New Zealand and France.</p></div>
+    <div class="grid" id="dest"></div>
+    <div class="center"><a class="btn" href="#contact">Ask about another country <span data-icon="globe"></span></a></div>
+  </div>
+</section>
+
+<section class="mist" id="services">
+  <div class="wrap">
+    <div class="head reveal"><h2>What we do</h2><p>For foundation, diploma, bachelor's, master's and doctoral study.</p></div>
+    <div class="grid" id="svc"></div>
+  </div>
+</section>
+
+<section class="dark" id="gallery">
+  <div class="wrap">
+    <div class="head reveal"><h2>Life abroad</h2><p>Campuses, classrooms and the people you meet along the way.</p></div>
+    <div class="chips" id="filters" role="group" aria-label="Filter photos"></div>
+    <div class="gallery" id="photos"></div>
+    <p class="note">Stock photography. Replace with your own students' photos, with their permission.</p>
+  </div>
+</section>
+
+<section class="dark glow">
+  <div class="wrap reveal">
+    <h2>Unlock your<br><b>scholarship</b></h2>
+    <p>Find the awards you can realistically win, and apply on time.</p>
+    <a class="btn" href="#contact" data-course="Scholarship eligibility">Check eligibility <span data-icon="award"></span></a>
+  </div>
+</section>
+
+<section class="dark" id="stories">
+  <div class="wrap">
+    <div class="head"><h2>Student stories</h2>
+      <div class="arrows"><button type="button" class="btn" data-slide="-1" aria-label="Previous story" data-icon="left"></button><button type="button" class="btn" data-slide="1" aria-label="Next story" data-icon="arrow"></button></div></div>
+    <div class="rail" id="quotes" tabindex="0"></div>
+    <p class="note">Sample stories. Replace with real ones, shared with consent.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap split">
+    <h2 class="reveal">Good to know</h2>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="wrap split">
+    <div>
+      <h2>Let's plan your journey.</h2>
+      <ul class="lines">
+        <li><span data-icon="pin"></span><span data-cfg="address"></span></li>
+        <li><span data-icon="phone"></span><span data-cfg="phone"></span></li>
+        <li><span data-icon="mail"></span><span data-cfg="email"></span></li>
+      </ul>
+      <div class="actions">
+        <button class="btn" type="button" data-wa>WhatsApp us <span data-icon="chat"></span></button>
+        <a class="btn" id="maplink" target="_blank" rel="noopener" href="https://maps.google.com" data-map>Get directions <span data-icon="pin"></span></a>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <label>Full name<input name="name" autocomplete="name" required><span class="err"></span></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required><span class="err"></span></label>
+      <label>Destination<select name="destination" required><option value="">Choose a country</option></select><span class="err"></span></label>
+      <label class="full">Course<input name="course" required placeholder="e.g. MBA, Nursing"><span class="err"></span></label>
+      <label class="full">Message (optional)<textarea name="message" rows="2"></textarea><span class="err"></span></label>
+      <button class="btn full" type="submit">Request Free Consultation</button>
+      <div class="status" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#home"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l7 3 3 7zM10 14 21 4"/></svg></i>Skyfly Consult</a>
+    <button type="button" data-info="social">Instagram</button><button type="button" data-info="social">Facebook</button><button type="button" data-info="social">LinkedIn</button>
+    <div class="legal"><span>© <span id="year"></span> Skyfly Consult</span><button type="button" data-info="privacy">Privacy Policy</button><button type="button" data-info="terms">Terms</button></div>
+  </div>
+</footer>
+
+<div class="tools">
+  <div class="swatches" id="swatches" hidden></div>
+  <button class="fab" type="button" id="themeBtn" aria-label="Change colour theme" aria-expanded="false" data-icon="palette"></button>
+  <button class="fab wa" type="button" data-wa aria-label="Chat on WhatsApp" data-icon="chat"></button>
+</div>
+
+<dialog id="lightbox" aria-label="Photo viewer"><img alt=""><div class="foot"><p></p><button type="button" class="btn" data-step="-1" aria-label="Previous photo" data-icon="left"></button><button type="button" class="btn" data-step="1" aria-label="Next photo" data-icon="arrow"></button><button type="button" class="btn" data-close aria-label="Close" data-icon="close"></button></div></dialog>
+<dialog id="modal"><h3></h3><p></p><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<script>
+/* ========= EDIT YOUR DETAILS HERE ========= */
+const CONFIG = {
+  address: "Your office address",
+  phone: "Your phone number",
+  email: "hello@example.com",
+  whatsapp: "",      // digits only with country code, e.g. "97400000000"
+  mapQuery: "",      // your address as typed into Google Maps
+  formEndpoint: ""   // URL that receives form posts (Formspree, your own API, etc.)
+};
+
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+document.documentElement.classList.add("js");
+
+const ICONS = {
+  compass:'<circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/>',
+  cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5M22 9v6"/>',
+  book:'<path d="M12 6c-2-2-6-2-9-1v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zv14"/>',
+  file:'<path d="M14 3H6v18h12V7zv4h4M9 13h6M9 17h6"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/>',
+  passport:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/>',
+  award:'<circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/>',
+  wallet:'<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12.5h2M3 10h18"/>',
+  plane:'<path d="M21 4 3 11l7 3 3 7z"/><path d="m10 14 11-10"/>',
+  home:'<path d="m3 11 9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-7 13-7 13 0M16 5a3.5 3.5 0 0 1 0 7M18 15c3 .7 3.500 2.500 3.500 5"/>',
+  calendar:'<rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18"/>'
+};
+
+Object.assign(ICONS, {
+  close:'<path d="M6 6l12 12M18 6 6 18"/>', zoom:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/>',
+  arrow:'<path d="M4 12h16M14 6l6 6-6 6"/>', left:'<path d="M20 12H4M10 6l-6 6 6 6"/>', menu:'<path d="M3 8h18M3 16h18"/>', plus:'<path d="M12 5v14M5 12h14"/>',
+  pin:'<path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/>',
+  phone:'<path d="M5 3h4l2 5-2.500 1.500c1 3 3 5 6 6L16 13l5 2v4c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2z"/>',
+  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/>',
+  palette:'<path d="M12 3a9 9 0 1 0 0 18c3 0 0-4 3-4h3c5 0 3-14-6-14z"/><path d="M7.500 12h.01M9 8h.01M14 7.500h.01"/>'
+});
+const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+
+const DEST = [["United Kingdom","1513635269975-59663e0ac1ad","One-year master's options"],["Canada","1517935706615-2717063c2225","Co-op study programs"],["Australia","1506973035872-a4ec16b8e8d9","Research and student life"],["United States","1485738422979-f5c462d49f74","Flexible majors"],["Germany","1467269204594-9661b134dd2b","Low-tuition public universities"],["France","1502602898657-3e91760cbb34","Business and design schools"]];
+const SERVICES = [["compass","Career counselling","A direction that fits your strengths."],["cap","University & course","A balanced, realistic shortlist."],["file","Applications","Statements and forms, checked."],["chat","IELTS / PTE","Pick the right test and prepare."],["passport","Visa assistance","Clear checklists and interview practice."],["home","Arrival support","Housing, travel and settling in."]];
+const QUOTES = [["My shortlist finally made sense.","Sample student A","MSc Data Science · UK"],["The visa checklist removed all the guesswork.","Sample student B","Diploma in IT · Canada"],["Honest feedback made my statement far stronger.","Sample student C","BSc Nursing · Australia"],["I knew the funding requirements early.","Sample student D","MEng · Germany"]];
+const FAQ = [["When should I start?","Ideally 9 to 12 months before your intake."],["Do I need IELTS or PTE?","Most courses ask for an English test. Check which ones your course and visa accept."],["Can you guarantee a visa?","No. Only the immigration authority decides. We help you file a complete, accurate application."],["Is the first consultation free?","Yes, online or in person."]];
+const OTHER = ["Ireland","New Zealand","Other"];
+
+$("#dest").innerHTML = DEST.map(([n,p,d]) => `<a class="case reveal" href="#contact" data-pick="${n}"><img loading="lazy" src="https://images.unsplash.com/photo-${p}?w=700&h=875&fit=crop&q=75" alt="${n}"><span class="tag">Study in</span><span class="info"><h3>${n}</h3><p>${d}</p><span class="go">${icon("arrow")}</span></span></a>`).join("");
+$("#svc").innerHTML = SERVICES.map(([i,t,d], n) => `<article class="tile reveal"><span class="num">0${n+1}</span><span class="ico">${icon(i)}</span><h3>${t}</h3><p>${d}</p><a class="more" href="#contact" data-course="${t}">Enquire ${icon("arrow")}</a></article>`).join("");
+$("#quotes").innerHTML = QUOTES.map(([q,n,m]) => `<figure class="quote"><blockquote>${q}</blockquote><figcaption><i>${n.slice(-1)}</i><span><b>${n}</b>${m}</span></figcaption></figure>`).join("");
+
+/* Gallery: [photo, caption, category, size] */
+const PHOTOS = [["1562774053-701939374585","A campus lawn","Campus","big"],["1517486808906-6ca8b3f04846","New friends","Student life",""],["1498243691581-b145c3f54a5a","Library aisles","Campus",""],["1529156069898-49953e39b3ac","Exploring a new city","Student life","wide"],["1571260899304-425eee4c7efc","In class","Classrooms","wide"],["1541829070764-84a7d30dd3f3","Lecture hall","Classrooms","wide"],["1543269865-cbf427effbad","Study group","Student life","wide"],["1524178232363-1fb2b075b655","Seminar","Classrooms","wide"]];
+const photoUrl = (id, q) => `https://images.unsplash.com/photo-${id}?${q}`;
+$("#photos").innerHTML = PHOTOS.map(([id,t,c,s], n) => `<button type="button" class="shot reveal ${s}" data-n="${n}" data-cat="${c}" aria-label="Open photo: ${t}"><img loading="lazy" src="${photoUrl(id, s ? "w=1000&q=75" : "w=600&q=75")}" alt="${t}"><span>${t}${icon("zoom")}</span></button>`).join("");
+$("#filters").innerHTML = ["All", ...new Set(PHOTOS.map(p => p[2]))].map((c,n) => `<button type="button" aria-pressed="${!n}">${c}</button>`).join("");
+const shots = $$(".shot"), box = $("#lightbox");
+$("#filters").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  $$("#filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  shots.forEach(s => { const show = b.textContent === "All" || s.dataset.cat === b.textContent; s.hidden = !show; s.classList.add("in"); });
+  /* big and wide tiles only in the full view, so filtered sets have no gaps */
+  shots.forEach((s,n) => { const size = PHOTOS[n][3]; if (size) s.classList.toggle(size, b.textContent === "All"); });
+};
+let open_ = 0;
+const view = n => {
+  open_ = n;
+  const [id, t] = PHOTOS[n];
+  $("img", box).src = photoUrl(id, "w=1600&q=80"); $("img", box).alt = t; $("p", box).textContent = t;
+};
+const move = d => { const list = shots.filter(s => !s.hidden).map(s => +s.dataset.n); view(list[(list.indexOf(open_) + d + list.length) % list.length]); };
+$("#photos").onclick = e => { const s = e.target.closest(".shot"); if (s) { view(+s.dataset.n); box.showModal(); } };
+box.onclick = e => {
+  const b = e.target.closest("button");
+  if (e.target === box || (b && "close" in b.dataset)) box.close(); else if (b) move(+b.dataset.step);
+};
+box.onkeydown = e => { if (e.key === "ArrowLeft") move(-1); if (e.key === "ArrowRight") move(1); };
+$("#faqs").innerHTML = FAQ.map(([q,a]) => `<details name="faq"><summary>${q}${icon("plus")}</summary><p>${a}</p></details>`).join("");
+$$("[data-icon]").forEach(el => el.innerHTML = icon(el.dataset.icon));
+$$("[data-cfg]").forEach(el => el.textContent = CONFIG[el.dataset.cfg]);
+$("#form select").insertAdjacentHTML("beforeend", [...DEST.map(d => d[0]), ...OTHER].map(n => `<option>${n}</option>`).join(""));
+$("#year").textContent = new Date().getFullYear();
+if (CONFIG.mapQuery) $("#maplink").href = `https://maps.google.com/maps?q=${encodeURIComponent(CONFIG.mapQuery)}`;
+
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Loading screen: leaves once the page has loaded, and never later than 3s */
+const loader = $("#loader"), born = performance.now();
+const done = () => setTimeout(() => loader.classList.add("done"), Math.max(0, 1400 - (performance.now() - born)));
+addEventListener("load", done); setTimeout(done, 3000);
+
+/* Falling windows: [icon, title, detail, left, start delay, tilt] */
+$(".rain").innerHTML = [["cap","Offer received","MSc Data Science","67%","-1s","-4deg"],["passport","Visa approved","Study permit","82%","-6s","5deg"],["award","Scholarship","Applications open","70%","-10.5s","3deg"],["calendar","Counselling","Tomorrow, 11:00","84%","-13s","-5deg"]]
+  .map(([i,t,d,x,delay,r], n) => `<div class="win" style="--x:${innerWidth > 1200 ? x : (n % 2 ? "56%" : "26%")};--d:${delay};--r:${r}"><header><i></i><i></i><i></i></header><div>${icon(i)}<span><b>${t}</b>${d}</span></div></div>`).join("");
+
+/* Mouse-following nodes: a chain of small squares joined by lines */
+if (!calm && matchMedia("(pointer: fine)").matches) {
+  const cv = $("#nodes"), cx = cv.getContext("2d");
+  const chain = Array.from({length:9}, () => ({x:0, y:0}));
+  let mx = 0, my = 0, live = false, running = false;
+  const size = () => { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); };
+  size(); addEventListener("resize", size);
+  const draw = t => {
+    cx.clearRect(0, 0, innerWidth, innerHeight);
+    if (!live) { running = false; return; }
+    const color = getComputedStyle(document.documentElement).getPropertyValue("--a").trim();
+    chain.forEach((n, i) => {
+      const lead = i ? chain[i-1] : {x:mx, y:my}, sway = i ? Math.sin(t/300 + i*1.7) * 2.2 : 0;
+      n.x += (lead.x - n.x) * .32 + sway; n.y += (lead.y - n.y) * .32 + (i ? Math.cos(t/340 + i*2.3) * 2.2 : 0);
+    });
+    cx.strokeStyle = cx.fillStyle = color; cx.lineWidth = 1;
+    chain.forEach((n, i) => {
+      [chain[i+1], chain[i+2]].forEach((m, j) => { if (!m) return; cx.globalAlpha = (j ? .25 : .7) * (1 - i/chain.length); cx.beginPath(); cx.moveTo(n.x, n.y); cx.lineTo(m.x, m.y); cx.stroke(); });
+      const s = 7 - i * .5; cx.globalAlpha = 1 - i/(chain.length+2); cx.fillRect(n.x - s/2, n.y - s/2, s, s);
+    });
+    requestAnimationFrame(draw);
+  };
+  addEventListener("pointermove", e => {
+    mx = e.clientX; my = e.clientY;
+    if (!live) { live = true; chain.forEach(n => { n.x = mx; n.y = my; }); }
+    if (!running) { running = true; requestAnimationFrame(draw); }
+  }, {passive:true});
+  document.documentElement.addEventListener("pointerleave", () => live = false);
+}
+
+/* Header and mobile menu */
+const header = $("body>header"), burger = $(".burger");
+const setMenu = open => { header.classList.toggle("open", open); burger.setAttribute("aria-expanded", open); };
+burger.onclick = () => setMenu(!header.classList.contains("open"));
+$("#menu").onclick = e => { if (e.target.closest("a")) setMenu(false); };
+addEventListener("keydown", e => { if (e.key === "Escape") { setMenu(false); $("#swatches").hidden = true; } });
+
+/* Hero slides */
+const slides = $$(".slide"), tabs = $$(".tabs button");
+let at = 0, timer;
+const go = i => {
+  at = i;
+  slides.forEach((s,n) => s.classList.toggle("on", n === i));
+  tabs.forEach(t => t.classList.remove("on")); void tabs[i].offsetWidth; tabs[i].classList.add("on");
+  clearTimeout(timer); if (!calm) timer = setTimeout(() => go((at+1) % slides.length), 6000);
+};
+tabs.forEach((t,i) => t.onclick = () => go(i));
+go(0);
+
+/* Water edge: a soft ripple spreads once from the sides of pictures, cards, icons and buttons */
+if (!calm && matchMedia("(pointer: fine)").matches) {
+  const TARGETS = ".case,.tile,.shot,.quote,.btn,.chips button,.fab,.tile .ico,.case .go";
+  const LIFE = 1500, RINGS = 3, GAP = 280, cv = $("#water"), cx = cv.getContext("2d");
+  let waves = [], running = false;
+  const size = () => { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); };
+  size(); addEventListener("resize", size);
+
+  /* one wavy outline, "grow" pixels outside the element */
+  const outline = (box, grow, amp, phase, round) => {
+    const x = box.left - grow, y = box.top - grow, w = box.width + grow*2, h = box.height + grow*2;
+    cx.beginPath();
+    if (round) {
+      for (let a = 0; a <= 64; a++) { const t = a/64 * Math.PI*2, r = w/2 + Math.sin(t*8 + phase) * amp; cx.lineTo(x + w/2 + Math.cos(t)*r, y + h/2 + Math.sin(t)*r); }
+    } else {
+      [[x,y,1,0,w,0,-1],[x+w,y,0,1,h,1,0],[x+w,y+h,-1,0,w,0,1],[x,y+h,0,-1,h,-1,0]].forEach(([sx,sy,dx,dy,len,nx,ny]) => {
+        const n = Math.max(8, len/6 | 0);
+        for (let i = 0; i <= n; i++) {
+          const d = len*i/n, o = Math.sin(d/len * Math.PI * Math.max(2, Math.round(len/70)) * 2 + phase) * amp * Math.sin(Math.PI*i/n);
+          cx.lineTo(sx + dx*d + nx*o, sy + dy*d + ny*o);
+        }
+      });
+    }
+    cx.closePath(); cx.stroke();
+  };
+  const frame = t => {
+    cx.clearRect(0, 0, innerWidth, innerHeight);
+    waves = waves.filter(w => t - w.start < LIFE + GAP*(RINGS-1));
+    const color = getComputedStyle(document.documentElement).getPropertyValue("--a").trim();
+    waves.forEach(w => {
+      const box = w.el.getBoundingClientRect(), round = w.el.classList.contains("fab");
+      Array.from({length:RINGS}, (_, ring) => {
+        const k = (t - w.start - ring*GAP) / LIFE;
+        if (k <= 0 || k >= 1) return;
+        cx.strokeStyle = color; cx.lineWidth = 2.2 - ring*.4; cx.globalAlpha = (1-k) * (.9 - ring*.2);
+        outline(box, 3 + 22 * (1 - (1-k)**2), 4.5 * (1-k), k*8 + ring*2, round);
+      });
+    });
+    if (waves.length) requestAnimationFrame(frame); else running = false;
+  };
+  const splash = el => {
+    if (waves.some(w => w.el === el)) return;
+    waves.push({el, start: performance.now()});
+    if (!running) { running = true; requestAnimationFrame(frame); }
+  };
+  let hovered = null;
+  document.addEventListener("pointerover", e => {
+    const el = e.target.closest(TARGETS);
+    if (el && !el.contains(e.relatedTarget)) splash(el);
+    hovered = el;
+  });
+  document.documentElement.addEventListener("pointerleave", () => hovered = null);
+  setInterval(() => { if (hovered) splash(hovered); }, 2400);
+}
+
+/* Hero water: the mouse disturbs a wave simulation that bends the opening photo (WebGL).
+   Mouse only, off for reduced motion. */
+if (!calm && matchMedia("(pointer: fine)").matches) {
+  const CELL = 5, DAMP = .975;
+  const hero = $(".hero");
+  let W, H, now, prev, map, energy = 0, last = null;
+  const size = () => {
+    W = Math.ceil(innerWidth / CELL); H = Math.ceil(innerHeight / CELL);
+    now = new Float32Array(W*H); prev = new Float32Array(W*H); map = new Uint8Array(W*H).fill(128);
+  };
+  size(); addEventListener("resize", size);
+
+  const drop = (x, y, force) => {
+    const cx = x / CELL | 0, cy = y / CELL | 0;
+    for (let j = -3; j <= 3; j++) for (let i = -3; i <= 3; i++) {
+      const d = Math.hypot(i, j), px = cx+i, py = cy+j;
+      if (d <= 3 && px > 0 && py > 0 && px < W-1 && py < H-1) now[py*W+px] -= force * (1 - d/3.5);
+    }
+    energy = 220;
+  };
+  addEventListener("pointermove", e => {
+    if (!hero.contains(e.target)) { last = null; return; }
+    const x = e.clientX, y = e.clientY;
+    if (last) {
+      const dist = Math.hypot(x-last.x, y-last.y), steps = Math.ceil(dist / 8);
+      for (let i = 1; i <= steps; i++) drop(last.x + (x-last.x)*i/steps, last.y + (y-last.y)*i/steps, Math.min(4 + dist*.18, 13));
+    }
+    last = {x, y};
+  }, {passive:true});
+  hero.addEventListener("pointerdown", e => drop(e.clientX, e.clientY, 70), {passive:true});
+  document.documentElement.addEventListener("pointerleave", () => last = null);
+
+  const step = () => {
+    for (let y = 1; y < H-1; y++) for (let x = 1, i = y*W+1; x < W-1; x++, i++)
+      prev[i] = ((now[i-1] + now[i+1] + now[i-W] + now[i+W]) / 2 - prev[i]) * DAMP;
+    [now, prev] = [prev, now];
+  };
+  const paint = () => { for (let i = 0; i < W*H; i++) map[i] = Math.max(0, Math.min(255, 128 + now[i]*3)); };
+
+  /* Hero photo refraction */
+  const cv = $("#waterphoto"), gl = cv.getContext("webgl");
+  let drawPhoto = () => {};
+  if (gl) {
+    const shader = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, shader(gl.VERTEX_SHADER, "attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x+1.,1.-p.y)/2.;gl_Position=vec4(p,0.,1.);}"));
+    gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, `precision mediump float;
+      varying vec2 v; uniform sampler2D a,b,h; uniform vec2 ca,cb,texel,view,area; uniform float mixv,za,zb,top;
+      void main(){
+        vec2 s=(v*area+vec2(0.,top))/view;
+        float inside=step(0.,s.y)*step(s.y,1.);
+        float dx=texture2D(h,s-vec2(texel.x,0.)).r-texture2D(h,s+vec2(texel.x,0.)).r;
+        float dy=texture2D(h,s-vec2(0.,texel.y)).r-texture2D(h,s+vec2(0.,texel.y)).r;
+        vec2 o=vec2(dx,dy)*.09*inside;
+        vec3 one=texture2D(a,(v-.5)*ca/za+.5+o).rgb, two=texture2D(b,(v-.5)*cb/zb+.5+o).rgb;
+        gl_FragColor=vec4(mix(one,two,mixv)+(dx+dy)*.35*inside,1.);
+      }`));
+    gl.linkProgram(prog); gl.useProgram(prog);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 3,-1, -1,3]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    const U = n => gl.getUniformLocation(prog, n);
+    const texture = () => {
+      const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      return t;
+    };
+    const height = texture(), photos = [];
+    slides.forEach((s, n) => {
+      const img = new Image(); img.crossOrigin = "anonymous";
+      img.onload = () => {
+        const t = texture(); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, img);
+        photos[n] = {t, ratio: img.width / img.height};
+      };
+      img.src = s.src + "&water=1";
+    });
+    gl.uniform1i(U("a"), 0); gl.uniform1i(U("b"), 1); gl.uniform1i(U("h"), 2);
+    let cur = at, old = at, since = 0, oldSince = 0;
+    drawPhoto = t => {
+      const box = cv.getBoundingClientRect();
+      if (box.bottom <= 0) return;
+      if (at !== cur) { old = cur; oldSince = since; cur = at; since = t; }
+      const A = photos[old], B = photos[cur];
+      if (!A || !B) return;
+      const w = Math.round(box.width), hh = Math.round(box.height);
+      if (cv.width !== w || cv.height !== hh) { cv.width = w; cv.height = hh; gl.viewport(0, 0, w, hh); }
+      const ratio = w / hh, fit = r => r > ratio ? [ratio/r, 1] : [1, r/ratio];
+      const zoom = from => 1.08 - .08 * Math.min((t - from) / 7000, 1);
+      gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, A.t);
+      gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, B.t);
+      gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, height);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, W, H, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, map);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.uniform2fv(U("ca"), fit(A.ratio)); gl.uniform2fv(U("cb"), fit(B.ratio));
+      gl.uniform2f(U("texel"), 1/W, 1/H); gl.uniform2f(U("view"), W*CELL, H*CELL); gl.uniform2f(U("area"), box.width, box.height);
+      gl.uniform1f(U("top"), box.top); gl.uniform1f(U("za"), zoom(oldSince)); gl.uniform1f(U("zb"), zoom(since));
+      gl.uniform1f(U("mixv"), Math.min((t - since) / 1200, 1));
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      cv.classList.add("ready");
+    };
+  }
+
+  const frame = t => {
+    if (energy > 0) {
+      step(); paint();
+      if (--energy === 0) { now.fill(0); prev.fill(0); map.fill(128); }
+    }
+    drawPhoto(t);
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+}
+
+/* Statement lights up as you scroll */
+const say = $("#say");
+say.innerHTML = say.textContent.split(" ").map(w => `<span>${w}</span>`).join(" ");
+const words = $$("span", say);
+const onScroll = () => {
+  header.classList.toggle("scrolled", scrollY > 20);
+  const lit = (innerHeight * .85 - say.getBoundingClientRect().top) / (innerHeight * .55) * words.length;
+  words.forEach((w,i) => w.classList.toggle("lit", i < lit));
+};
+addEventListener("scroll", onScroll, {passive:true}); addEventListener("resize", onScroll); onScroll();
+
+const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }), {threshold:.1});
+$$(".reveal").forEach(el => seen.observe(el));
+
+$$("[data-slide]").forEach(b => b.onclick = () => { const r = $("#quotes"); r.scrollBy({left: +b.dataset.slide * (r.firstElementChild.offsetWidth + 24), behavior: calm ? "auto" : "smooth"}); });
+
+/* Popups */
+const modal = $("#modal");
+const show = (title, text) => { $("h3", modal).textContent = title; $("p", modal).textContent = text; modal.showModal(); };
+const INFO = {
+  social:["Social profiles","Add your social media links to connect these buttons."],
+  privacy:["Privacy Policy","Add your policy here: what you collect, why, how long you keep it and how to request deletion."],
+  terms:["Terms","Add your service terms here: fees, refunds and responsibilities."]
+};
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-info],[data-wa],[data-pick],[data-course],[data-map]"); if (!t) return;
+  const d = t.dataset;
+  if (d.info) show(...INFO[d.info]);
+  if (d.pick) $("#form select").value = d.pick;
+  if (d.course) $('#form [name="course"]').value = d.course;
+  if ("map" in d && !CONFIG.mapQuery) { e.preventDefault(); show("Map not set up yet","Add your address in the CONFIG section of this file."); }
+  if ("wa" in d) CONFIG.whatsapp
+    ? open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("Hello, I'd like a free study abroad consultation.")}`, "_blank", "noopener")
+    : show("WhatsApp not set up yet", "Add your WhatsApp number in the CONFIG section of this file.");
+});
+
+/* Contact form */
+const form = $("#form"), statusBox = $(".status", form);
+const validate = el => {
+  const v = el.value.trim();
+  let msg = "";
+  if (el.required && !v) msg = "This field is required.";
+  else if (el.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) msg = "Enter a valid email address.";
+  else if (el.type === "tel" && (!/^\+?[\d\s()-]+$/.test(v) || v.replace(/\D/g,"").length < 7)) msg = "Enter a valid phone number.";
+  el.setAttribute("aria-invalid", !!msg);
+  el.nextElementSibling.textContent = msg;
+  return !msg;
+};
+form.addEventListener("input", e => { if (e.target.getAttribute("aria-invalid") === "true") validate(e.target); });
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  statusBox.textContent = "";
+  const bad = $$("input,select,textarea", form).filter(el => !validate(el));
+  if (bad.length) return bad[0].focus();
+  if (!CONFIG.formEndpoint) { statusBox.textContent = "Your details look good, but they were NOT sent: this form is not connected yet."; return; }
+  const btn = $("[type=submit]", form);
+  btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    const res = await fetch(CONFIG.formEndpoint, {method:"POST", body:new FormData(form), headers:{Accept:"application/json"}});
+    if (!res.ok) throw new Error(res.status);
+    form.reset(); statusBox.textContent = "Thank you. We have received your request and will contact you soon.";
+  } catch { statusBox.textContent = "Sorry, your request could not be sent. Please try again or contact us by phone."; }
+  btn.disabled = false; btn.textContent = "Request Free Consultation";
+});
+
+/* Theme switcher */
+const THEMES = {corporate:["Modern Corporate","#14284b","#f26a21"],soft:["Soft Luxury","#5c4033","#dca7a7"],earth:["Warm Earth","#8f3f27","#9caf88"],luxury:["Luxury","#6d1a36","#e8d3a2"],nature:["Nature","#1f4d36","#e59aa4"],minimal:["Minimal","#111","#e9e2d3"],ocean:["Ocean","#0d5257","#ff7f6e"],creative:["Creative","#47267a","#ffd23f"],fresh:["Fresh","#2b3138","#8fdcbc"],elegant:["Elegant","#4a5124","#f0e6c2"]};
+const sw = $("#swatches"), themeBtn = $("#themeBtn");
+const setTheme = k => { document.documentElement.dataset.theme = k; $$("button", sw).forEach(b => b.setAttribute("aria-pressed", b.dataset.t === k)); try { localStorage.setItem("theme", k); } catch {} };
+sw.innerHTML = Object.entries(THEMES).map(([k,[n,p,a]]) => `<button type="button" data-t="${k}" title="${n}" aria-label="${n}" style="background:linear-gradient(135deg,${p} 50%,${a} 50%)"></button>`).join("");
+sw.onclick = e => e.target.dataset.t && setTheme(e.target.dataset.t);
+themeBtn.onclick = () => { sw.hidden = !sw.hidden; themeBtn.setAttribute("aria-expanded", !sw.hidden); };
+let saved; try { saved = localStorage.getItem("theme"); } catch {}
+setTheme(THEMES[saved] ? saved : "corporate");
+</script>
+</body>
+</html>
